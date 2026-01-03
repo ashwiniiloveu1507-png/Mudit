@@ -1,0 +1,7 @@
+{
+  "name": "Forever with Ashu",
+  "description": "A deeply romantic and interactive experience designed to seek forgiveness and propose marriage to the wonderful Ashu, featuring AI-generated love notes and playful interactive elements.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
